@@ -1,0 +1,12 @@
+{
+  "name": "yk-workbench-push",
+  "version": "1.0.0",
+  "description": "YK工作台推送服务器（Vercel Serverless + Cron）",
+  "main": "api/index.js",
+  "dependencies": {
+    "web-push": "^3.6.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
